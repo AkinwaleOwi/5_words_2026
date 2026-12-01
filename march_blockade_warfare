@@ -309,17 +309,18 @@ Important distinction: A naval blockade during an armed conflict, economic sanct
 -| Automatic Identification System (AIS) | A ship-transmitted identification and tracking system. |
 
 
-| Vessel Monitoring | Observation of vessel movements and activities. |
-| Satellite Surveillance | Observation of maritime activity using satellites. |
-| Synthetic Aperture Radar (SAR) | Radar imaging technology capable of observing the Earth's surface. |
-| Signals Intelligence (SIGINT) | Intelligence derived from intercepted signals. |
-| Open-Source Intelligence (OSINT) | Intelligence gathered from publicly available information. |
-| Intelligence Fusion | Combining multiple intelligence sources into a coherent assessment. |
-| Maritime Traffic Analysis | Studying patterns of vessel movement and shipping activity. |
-| Situational Awareness | Understanding relevant events and conditions. |
-| Information Asymmetry | A situation where one party has more or better information than another. |
-| Strategic Warning | Information indicating a potential future threat or crisis. |
+-| Vessel Monitoring | Observation of vessel movements and activities. |
+-| Satellite Surveillance | Observation of maritime activity using satellites. |
+-| Synthetic Aperture Radar (SAR) | Radar imaging technology capable of observing the Earth's surface. |
+$| Signals Intelligence (SIGINT) | Intelligence derived from intercepted signals. |
+-| Open-Source Intelligence (OSINT) | Intelligence gathered from publicly available information. |
+$| Intelligence Fusion | Combining multiple intelligence sources into a coherent assessment. |
+$| Maritime Traffic Analysis | Studying patterns of vessel movement and shipping activity. |
+-| Situational Awareness | Understanding relevant events and conditions. |
+$| Information Asymmetry | A situation where one party has more or better information than another. |
+$| Strategic Warning | Information indicating a potential future threat or crisis. |
 
+--------------------------------------------------------------------
 # 8. Historical blockade warfare
 
 These historical examples are particularly important because they demonstrate the political, economic, humanitarian, and military consequences of blockade policies.
@@ -358,13 +359,13 @@ A prolonged struggle over maritime supply, commercial shipping, and access to es
 
 | Term | Definition |
 | --- | --- |
-| Strategic Leverage | The ability to influence another actor through an advantageous position. |
-| Coercive Diplomacy | Using threats or limited pressure to influence political decisions. |
-| Compellence | Attempting to make another actor change an existing policy or behavior. |
-| Deterrence | Discouraging an actor from taking a particular action. |
-| Escalation | An increase in the intensity or scope of a conflict. |
-| Escalation Dominance | Having an advantage in the ability to manage or control escalation. |
-| Strategic Signaling | Communicating intentions and resolve through actions or statements. |
+$| Strategic Leverage | The ability to influence another actor through an advantageous position. |
+$| Coercive Diplomacy | Using threats or limited pressure to influence political decisions. |
+$| Compellence | Attempting to make another actor change an existing policy or behavior. |
+-| Deterrence | Discouraging an actor from taking a particular action. |
+-| Escalation | An increase in the intensity or scope of a conflict. |
+$| Escalation Dominance | Having an advantage in the ability to manage or control escalation. |
+$| Strategic Signaling | Communicating intentions and resolve through actions or statements. |
 | Bargaining Power | The ability to influence negotiations and their outcomes. |
 | Economic Interdependence | Mutual reliance between economies. |
 | Strategic Dependency | Reliance on another country for an essential resource or service. |
