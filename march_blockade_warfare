@@ -366,14 +366,18 @@ $| Compellence | Attempting to make another actor change an existing policy or b
 -| Escalation | An increase in the intensity or scope of a conflict. |
 $| Escalation Dominance | Having an advantage in the ability to manage or control escalation. |
 $| Strategic Signaling | Communicating intentions and resolve through actions or statements. |
-| Bargaining Power | The ability to influence negotiations and their outcomes. |
-| Economic Interdependence | Mutual reliance between economies. |
-| Strategic Dependency | Reliance on another country for an essential resource or service. |
-| Coercive Effect | The extent to which pressure influences another actor's decisions. |
-| Political Will | The determination of political leadership to pursue an objective. |
-| National Resilience | A country's capacity to withstand and recover from major disruptions. |
-| Strategic Endurance | The ability to sustain national efforts over time. |
-| Cost Imposition | Creating economic, political, or other costs for an opposing actor. |
+
+
+-| Bargaining Power | The ability to influence negotiations and their outcomes. |
+-| Economic Interdependence | Mutual reliance between economies. |
+-| Strategic Dependency | Reliance on another country for an essential resource or service. |
+3| Coercive Effect | The extent to which pressure influences another actor's decisions. |
+4| Political Will | The determination of political leadership to pursue an objective. |
+
+
+0| National Resilience | A country's capacity to withstand and recover from major disruptions. |
+1| Strategic Endurance | The ability to sustain national efforts over time. |
+2| Cost Imposition | Creating economic, political, or other costs for an opposing actor. |
 
 # 10. Major thinkers and books
 
