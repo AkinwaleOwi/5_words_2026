@@ -60,12 +60,12 @@ If I were designing an advanced curriculum, I would divide mastery into these di
 | Military history | Understanding why historical campaigns succeeded or failed. |
 
 
-| Political science | Understanding legitimacy, state power, and revolutionary movements. |
-| Military strategy | Understanding the relationship between objectives, resources, and outcomes. |
-| Intelligence studies | Understanding intelligence collection, assessment, and uncertainty. |
-| Human geography | Understanding how geography and communities influence conflict. |
-| Sociology | Understanding collective behavior, identity, and social organization. |
-| Psychology | Understanding morale, persuasion, group dynamics, and decision-making. |
+0.| Political science | Understanding legitimacy, state power, and revolutionary movements. |
+1| Military strategy | Understanding the relationship between objectives, resources, and outcomes. |
+2.| Intelligence studies | Understanding intelligence collection, assessment, and uncertainty. |
+3. | Human geography | Understanding how geography and communities influence conflict. |
+-| Sociology | Understanding collective behavior, identity, and social organization. |
+4.| Psychology | Understanding morale, persuasion, group dynamics, and decision-making. |
 | Economics | Understanding war economies, resource constraints, and institutional sustainability. |
 | International relations | Understanding foreign intervention, alliances, and proxy conflicts. |
 | International humanitarian law | Understanding civilian protections, combatant status, and legal restrictions in armed conflict. |
